@@ -1,0 +1,78 @@
+{
+  "geo:madrid": {
+    "data": {
+      "latitude": 40.4165,
+      "longitude": -3.70256,
+      "name": "Madrid",
+      "country": "España"
+    },
+    "timestamp": 1774296573922
+  },
+  "weather:40.42:-3.70": {
+    "data": {
+      "temperature": 12.6,
+      "windspeed": 5.3,
+      "winddirection": 28,
+      "weathercode": 1,
+      "time": "2026-03-23T21:00"
+    },
+    "timestamp": 1774296574838
+  },
+  "geo:valencia": {
+    "data": {
+      "latitude": 39.47391,
+      "longitude": -0.37966,
+      "name": "Valencia",
+      "country": "España"
+    },
+    "timestamp": 1774296602885
+  },
+  "geo:barcelona": {
+    "data": {
+      "latitude": 41.38879,
+      "longitude": 2.15899,
+      "name": "Barcelona",
+      "country": "España"
+    },
+    "timestamp": 1774296602935
+  },
+  "weather:41.39:2.16": {
+    "data": {
+      "temperature": 12.1,
+      "windspeed": 3.4,
+      "winddirection": 288,
+      "weathercode": 3,
+      "time": "2026-03-23T21:00"
+    },
+    "timestamp": 1774296609079
+  },
+  "weather:39.47:-0.38": {
+    "data": {
+      "temperature": 12.4,
+      "windspeed": 2.9,
+      "winddirection": 7,
+      "weathercode": 2,
+      "time": "2026-03-23T21:00"
+    },
+    "timestamp": 1774296609778
+  },
+  "geo:buenos aires": {
+    "data": {
+      "latitude": -34.61315,
+      "longitude": -58.37723,
+      "name": "Buenos Aires",
+      "country": "Argentina"
+    },
+    "timestamp": 1774296630632
+  },
+  "weather:-34.61:-58.38": {
+    "data": {
+      "temperature": 23.4,
+      "windspeed": 17.4,
+      "winddirection": 232,
+      "weathercode": 0,
+      "time": "2026-03-23T17:00"
+    },
+    "timestamp": 1774296631571
+  }
+}
